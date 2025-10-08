@@ -1,0 +1,46 @@
+      body {
+        background: #222;
+        color: #fff;
+        margin: 0;
+        height: 100vh;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        transition: background-image 1s;
+      }
+
+      h1 {
+        font-size: 8vh;
+      }
+
+      h3 {
+        font-size: 4vh;
+        color: #eee9;
+      }
+
+      h1,
+      h3 {
+        font-weight: 100;
+      }
+
+      main {
+        background: linear-gradient(0deg, #210a, #210a);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .caption {
+        background: #0007;
+        padding: 20px;
+        border-radius: 3px;
+      }
+
+      .hidden {
+        display: none;
+      }
